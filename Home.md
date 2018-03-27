@@ -1,3 +1,3 @@
 # Fitbit Hacking Wiki
 
-[Easterhegg18 Workshop]
+[[Easterhegg18 Workshop]]
