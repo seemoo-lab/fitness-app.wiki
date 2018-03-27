@@ -9,6 +9,12 @@ In this workshop we want to introduce you Fitbit hacking. We show you how to mod
 
 ## Fitbit does not charge anymore
 * Free the Fitbit PCB from its casing using the hot air gun at about **200 degree**. We will help you with this step. 
+* The result should look similar to this, you will also have a battery and the coin cell vibration motor attached to it:
+![Fitbit PCB](https://d3nevzfk7ii3be.cloudfront.net/igi/tN2Vj41X3624b2sY.standard) 
+
+CC BY-NC-SA 3.0 ifixit.com (Sam Lionheart) 
+
+* The next step is to use some clips to power the Fitbit, the following image shows where the Fitbits needs to beconnected to power (see + and -)
 
 ## Get the encryption key
 
