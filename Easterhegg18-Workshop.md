@@ -14,7 +14,8 @@ In this workshop we want to introduce you Fitbit hacking. We show you how to mod
 
 CC BY-NC-SA 3.0 ifixit.com (Sam Lionheart) 
 
-* The next step is to use some clips to power the Fitbit, the following image shows where the Fitbits needs to beconnected to power (see + and -)
+* The next step is to use some clips to power the Fitbit, the following image shows where the Fitbits needs to beconnected to power (see + and -):
+![Fitbit PCB Marked](https://raw.githubusercontent.com/seemoo-lab/fitness-app/master/gfx/Fitbit_Flex_PCB.png)
 
 ## Get the encryption key
 
