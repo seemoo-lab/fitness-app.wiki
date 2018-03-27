@@ -4,8 +4,8 @@ In this workshop we want to introduce you Fitbit hacking. We show you how to mod
 ## What to do on the workshop?
 * Grab a Fitbit
 * Check if it still charges
-* Yes? Cool, goto: 
-* No? No problem, goto: 
+* Yes? Cool, goto: [Its alive!](https://github.com/seemoo-lab/fitness-app/wiki/Easterhegg18-Workshop#the-fitbit-still-charges)
+* No? No problem, goto: [Its dead Jim](https://github.com/seemoo-lab/fitness-app/wiki/Easterhegg18-Workshop#the-fitbit-still-charges)
 
 
 ## The Fitbit still charges
