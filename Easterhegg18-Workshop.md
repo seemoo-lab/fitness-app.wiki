@@ -30,3 +30,4 @@ CC BY-NC-SA 3.0 ifixit.com (Sam Lionheart)
 <img src="https://raw.githubusercontent.com/seemoo-lab/fitness-app/master/gfx/Screenshot_20180330-141413.png" width="200">
 
 ## Flash a new firmware to the Fitbit
+* Download our [prebuild image](https://github.com/seemoo-lab/fitness-firmware/raw/master/prebuild/flexFlashAll.bin)
