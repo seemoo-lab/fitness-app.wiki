@@ -24,6 +24,7 @@ CC BY-NC-SA 3.0 ifixit.com (Sam Lionheart)
 ## Get the encryption key
 * Start our Fitness app
 * Search for your Fitbit (this step can be a bit problematic, look for the MAC address)
+<img src="https://raw.githubusercontent.com/seemoo-lab/fitness-app/master/gfx/Screenshot_20180330-145121.png" width=200">
 * After connecting to the Fitbit your screen should look like this:
 <img src="https://raw.githubusercontent.com/seemoo-lab/fitness-app/master/gfx/Screenshot_20180330-141413.png" width="200">
 
