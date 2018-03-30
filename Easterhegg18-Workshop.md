@@ -22,7 +22,8 @@ CC BY-NC-SA 3.0 ifixit.com (Sam Lionheart)
 * After connecting the Fitbit to the power supply you should be able to see it blinking, now you can continue with  [getting the encryption key.](https://github.com/seemoo-lab/fitness-app/wiki/Easterhegg18-Workshop#get-the-encryption-key)
 
 ## Get the encryption key
-* Optional: Connect a Bluetooth dongle, or use your internal one
-* Start your Bluetooth interface: `sudo hciconfig hci0 up`
+* Start our Fitness app
+* Search for your Fitbit (this step can be a bit problematic, look for the MAC address)
+* After connecting to the Fitbit your screen should look like this:
 
 ## Flash a new firmware to the Fitbit
