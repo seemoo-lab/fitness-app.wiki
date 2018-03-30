@@ -25,6 +25,6 @@ CC BY-NC-SA 3.0 ifixit.com (Sam Lionheart)
 * Start our Fitness app
 * Search for your Fitbit (this step can be a bit problematic, look for the MAC address)
 * After connecting to the Fitbit your screen should look like this:
-[App Connected](https://raw.githubusercontent.com/seemoo-lab/fitness-app/master/gfx/Screenshot_20180330-141413.png)
+<img src="https://raw.githubusercontent.com/seemoo-lab/fitness-app/master/gfx/Screenshot_20180330-141413.png" width="200">
 
 ## Flash a new firmware to the Fitbit
